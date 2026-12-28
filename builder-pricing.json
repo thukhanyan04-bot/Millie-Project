@@ -1,0 +1,133 @@
+{
+  "type": "BUILDER_HQ_PRICING",
+  "version": 3,
+  "exportedAt": "2026-12-28T10:50:13.588Z",
+  "M": [
+    [
+      "Lower leaf base",
+      1,
+      62.5
+    ],
+    [
+      "Upper leaf base",
+      1,
+      62.5
+    ],
+    [
+      "Ice placement",
+      1,
+      62.5
+    ],
+    [
+      "Leaf replacement",
+      3,
+      187.5
+    ],
+    [
+      "Lower lava filling",
+      3,
+      187.5
+    ],
+    [
+      "Piston placement",
+      2,
+      125
+    ],
+    [
+      "Upper lava placement",
+      2,
+      125
+    ],
+    [
+      "Trip wire placement",
+      1,
+      62.5
+    ],
+    [
+      "TNT dupers",
+      2,
+      125
+    ]
+  ],
+  "C": [
+    [
+      "Sell axe chamber",
+      1,
+      500
+    ],
+    [
+      "Item catcher",
+      2,
+      1500
+    ],
+    [
+      "Obi walls",
+      1,
+      2000
+    ],
+    [
+      "Dug out area",
+      3,
+      7000
+    ]
+  ],
+  "builders": [
+    {
+      "id": "60rad7lnya5my5hwd9i",
+      "code": "B-0001",
+      "name": "Vyn",
+      "teamId": "T-0001",
+      "teamName": "Alpha"
+    },
+    {
+      "id": "wxju6id72pmy5hxfwo",
+      "code": "B-0002",
+      "name": "Ho",
+      "teamId": "T-0001",
+      "teamName": "Alpha"
+    },
+    {
+      "id": "udcgc42qsiamy745knp",
+      "code": "B-0003",
+      "name": "Austin",
+      "teamId": "T-0001",
+      "teamName": "Alpha"
+    }
+  ],
+  "projects": [
+    {
+      "id": "532xkgsawk5my5jt8s8",
+      "code": "P-0004",
+      "name": "Cobble Farm #6",
+      "teamId": "T-0001",
+      "teamName": "Alpha",
+      "builderIds": [
+        "60rad7lnya5my5hwd9i",
+        "wxju6id72pmy5hxfwo",
+        "udcgc42qsiamy745knp"
+      ]
+    },
+    {
+      "id": "fdfsoy9krjcmy5lolt0",
+      "code": "P-0005",
+      "name": "Cobble Farm #7",
+      "teamId": "",
+      "teamName": "",
+      "builderIds": []
+    },
+    {
+      "id": "37qv6qf58f3my5lowrw",
+      "code": "P-0006",
+      "name": "Cobble Farm #8",
+      "teamId": "",
+      "teamName": "",
+      "builderIds": []
+    }
+  ],
+  "teams": [
+    {
+      "id": "T-0001",
+      "name": "Alpha"
+    }
+  ]
+}
