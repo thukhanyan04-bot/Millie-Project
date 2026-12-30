@@ -1,7 +1,7 @@
 {
   "type": "BUILDER_HQ_PRICING",
   "version": 3,
-  "exportedAt": "2026-12-29T18:56:48.188Z",
+  "exportedAt": "2026-12-30T20:28:37.540Z",
   "M": [
     [
       "Lower leaf base",
@@ -107,9 +107,9 @@
   ],
   "projects": [
     {
-      "id": "532xkgsawk5my5jt8s8",
-      "code": "P-0004",
-      "name": "Cobble Farm #6",
+      "id": "fdfsoy9krjcmy5lolt0",
+      "code": "P-0005",
+      "name": "Cobble Farm #7",
       "teamId": "T-0001",
       "teamName": "Alpha",
       "builderIds": [
@@ -118,14 +118,6 @@
         "udcgc42qsiamy745knp",
         "9lf1e76skh4my7g2r57"
       ]
-    },
-    {
-      "id": "fdfsoy9krjcmy5lolt0",
-      "code": "P-0005",
-      "name": "Cobble Farm #7",
-      "teamId": "",
-      "teamName": "",
-      "builderIds": []
     },
     {
       "id": "37qv6qf58f3my5lowrw",
