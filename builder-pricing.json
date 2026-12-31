@@ -76,7 +76,6 @@
       "id": "60rad7lnya5my5hwd9i",
       "code": "B-0001",
       "name": "Vyn",
-      "passcode": "50143051",
       "teamId": "T-0001",
       "teamName": "Alpha"
     },
@@ -84,7 +83,6 @@
       "id": "wxju6id72pmy5hxfwo",
       "code": "B-0002",
       "name": "Ho",
-      "passcode": "58241505",
       "teamId": "T-0001",
       "teamName": "Alpha"
     },
@@ -92,7 +90,6 @@
       "id": "udcgc42qsiamy745knp",
       "code": "B-0003",
       "name": "Austin",
-      "passcode": "48743333",
       "teamId": "T-0001",
       "teamName": "Alpha"
     },
@@ -100,7 +97,6 @@
       "id": "9lf1e76skh4my7g2r57",
       "code": "B-0004",
       "name": "Endless",
-      "passcode": "82073058",
       "teamId": "T-0001",
       "teamName": "Alpha"
     }
