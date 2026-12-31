@@ -1,7 +1,7 @@
 {
   "type": "BUILDER_HQ_PRICING",
-  "version": 3,
-  "exportedAt": "2026-12-31T06:56:05.833Z",
+  "version": 4,
+  "exportedAt": "2026-12-31T09:35:22.978Z",
   "M": [
     [
       "Lower leaf base",
@@ -70,6 +70,14 @@
       3,
       7000
     ]
+  ],
+  "samples": [
+    {
+      "name": "Lower leaf base",
+      "url": "https://jezidisnjgczgvkcxhor.supabase.co/storage/v1/object/public/work-part-samples/lower-leaf-base/1798709693712-102bet.png",
+      "storagePath": "lower-leaf-base/1798709693712-102bet.png",
+      "description": ""
+    }
   ],
   "builders": [
     {
