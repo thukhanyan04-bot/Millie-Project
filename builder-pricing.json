@@ -1,7 +1,7 @@
 {
   "type": "BUILDER_HQ_PRICING",
   "version": 4,
-  "exportedAt": "2026-12-31T09:35:22.978Z",
+  "exportedAt": "2026-12-31T09:58:18.428Z",
   "M": [
     [
       "Lower leaf base",
@@ -76,6 +76,54 @@
       "name": "Lower leaf base",
       "url": "https://jezidisnjgczgvkcxhor.supabase.co/storage/v1/object/public/work-part-samples/lower-leaf-base/1798709693712-102bet.png",
       "storagePath": "lower-leaf-base/1798709693712-102bet.png",
+      "description": ""
+    },
+    {
+      "name": "Upper leaf base",
+      "url": "https://jezidisnjgczgvkcxhor.supabase.co/storage/v1/object/public/work-part-samples/upper-leaf-base/1798709967818-orjn7m.png",
+      "storagePath": "upper-leaf-base/1798709967818-orjn7m.png",
+      "description": ""
+    },
+    {
+      "name": "Ice placement",
+      "url": "https://jezidisnjgczgvkcxhor.supabase.co/storage/v1/object/public/work-part-samples/ice-placement/1798710148082-so6z4a.png",
+      "storagePath": "ice-placement/1798710148082-so6z4a.png",
+      "description": ""
+    },
+    {
+      "name": "Leaf replacement",
+      "url": "https://jezidisnjgczgvkcxhor.supabase.co/storage/v1/object/public/work-part-samples/leaf-replacement/1798710304616-9nvoun.png",
+      "storagePath": "leaf-replacement/1798710304616-9nvoun.png",
+      "description": ""
+    },
+    {
+      "name": "Lower lava filling",
+      "url": "https://jezidisnjgczgvkcxhor.supabase.co/storage/v1/object/public/work-part-samples/lower-lava-filling/1798710465057-m70ewa.png",
+      "storagePath": "lower-lava-filling/1798710465057-m70ewa.png",
+      "description": ""
+    },
+    {
+      "name": "Piston placement",
+      "url": "https://jezidisnjgczgvkcxhor.supabase.co/storage/v1/object/public/work-part-samples/piston-placement/1798710602341-x57b7r.png",
+      "storagePath": "piston-placement/1798710602341-x57b7r.png",
+      "description": ""
+    },
+    {
+      "name": "Upper lava placement",
+      "url": "https://jezidisnjgczgvkcxhor.supabase.co/storage/v1/object/public/work-part-samples/upper-lava-placement/1798710775083-v4nkpx.png",
+      "storagePath": "upper-lava-placement/1798710775083-v4nkpx.png",
+      "description": ""
+    },
+    {
+      "name": "Trip wire placement",
+      "url": "https://jezidisnjgczgvkcxhor.supabase.co/storage/v1/object/public/work-part-samples/trip-wire-placement/1798710920315-q6j5bh.png",
+      "storagePath": "trip-wire-placement/1798710920315-q6j5bh.png",
+      "description": ""
+    },
+    {
+      "name": "TNT dupers",
+      "url": "https://jezidisnjgczgvkcxhor.supabase.co/storage/v1/object/public/work-part-samples/tnt-dupers/1798711087060-5y2q1d.png",
+      "storagePath": "tnt-dupers/1798711087060-5y2q1d.png",
       "description": ""
     }
   ],
