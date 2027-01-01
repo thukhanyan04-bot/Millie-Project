@@ -2,8 +2,61 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Builder Portal</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1220;--card:#142137;--line:#2b4161;--txt:#edf4ff;--muted:#9cafc9;--blue:#79aaff;--green:#5bd6a2;--amber:#f0c36a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px system-ui,sans-serif}.wrap{max-width:980px;margin:auto;padding:24px 14px}.top,.head,.actions,.stats{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.brand{font-weight:900;letter-spacing:.06em}.muted,small{color:var(--muted)}.muted{font-size:11px}.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:16px;margin:12px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:grid;gap:5px}label{font-size:10px;color:var(--muted);font-weight:800}input,select,textarea{width:100%;background:#0c182a;border:1px solid var(--line);border-radius:8px;color:white;padding:10px;font:inherit}textarea{resize:vertical}.btn{border:0;border-radius:8px;padding:10px 14px;background:var(--blue);color:#071326;font-weight:800;cursor:pointer}.btn.alt{background:#263d5c;color:#edf4ff}.btn:disabled{opacity:.5;cursor:not-allowed}.stats{justify-content:stretch}.stat{flex:1;min-width:130px;background:#0e1b2f;border:1px solid var(--line);padding:12px;border-radius:9px}.stat b{display:block;font-size:20px}.stat small{font-size:10px}.section{color:var(--blue);font-size:11px;font-weight:900;letter-spacing:.1em;margin:17px 0 8px}.items{display:grid;grid-template-columns:1fr 1fr;gap:8px}.item{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#0e1b2f;border:1px solid var(--line);border-radius:8px;padding:9px}.item input{width:100px;text-align:right}.rowrec{border:1px solid var(--line);border-radius:8px;padding:11px;margin:8px 0;display:flex;justify-content:space-between;gap:12px;align-items:center}.pill{border-radius:20px;padding:3px 8px;font-size:10px;background:#263d5c}.pill.approved,.pill.paid{color:var(--green)}.pill.pending{color:var(--amber)}.pill.rejected{color:#ff8989}.pill.awaiting_builder_confirmation{color:#f0c36a}.pill.changes_requested{color:#ffb3a8}.pill.modified_approved{color:var(--green)}details.record-detail{width:100%;margin-top:10px;background:#0c182a;border:1px solid var(--line);border-radius:9px;padding:10px}details.record-detail summary{cursor:pointer;font-weight:800;color:var(--blue)}.diff{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}.diff>div{background:#142137;border:1px solid var(--line);padding:8px;border-radius:7px}.before{color:#ffaaa9}.after{color:var(--green)}.record-line{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid #263d5c}.record-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.hidden{display:none}.notice{background:#302a1c;border:1px solid #57492b;padding:10px;border-radius:8px;color:#f2d69a;font-size:11px;margin:10px 0}.progress{height:8px;background:#263d5c;border-radius:8px;overflow:hidden;position:relative}.progress .hq-fill{display:block;height:100%;background:#8491a3}.progress .builder-fill{position:absolute;left:0;top:0;height:100%;background:var(--green)}.progress-legend{display:flex;gap:12px;align-items:center;font-size:10px;color:var(--muted)}.progress-legend span{display:inline-flex;align-items:center;gap:4px}.progress-legend i{width:7px;height:7px;border-radius:50%;display:inline-block}.stat.unpaid{border-color:#9a6b25;background:#302718}.stat.unpaid b{color:#ffd17a}.stat.paid{border-color:#216d53;background:#102b25}.stat.paid b{color:#65e0ad}.stat.volunteer{border-color:#7652a8;background:#241a36}.stat.volunteer b{color:#c99aff}.price-tag{display:inline-block;color:#a9d5ff;background:#183d62;border:1px solid #32628e;border-radius:6px;padding:3px 7px;font-weight:900;font-size:12px}.sample-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.sample{background:#0e1b2f;border:1px solid var(--line);border-radius:9px;padding:8px;cursor:pointer}.sample img{width:100%;height:110px;object-fit:cover;border-radius:6px}.sample b{display:block;margin-top:6px;font-size:11px}.portal-modal{display:none;position:fixed;inset:0;z-index:30;background:#050b16dd;padding:18px;align-items:center;justify-content:center}.portal-modal.show{display:flex}.modal-box{width:min(900px,100%);max-height:90vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}.modal-head{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:-16px;background:var(--card);padding:4px 0 12px;z-index:2}.portal-nav{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.portal-nav .btn{flex:1;min-width:130px}.sample-link{display:inline-block;margin-top:5px;padding:4px 7px;border:1px solid #36577d;border-radius:6px;background:#1a3554;color:#c9e2ff;font-size:10px;cursor:pointer}.sample-link:disabled{opacity:.45;cursor:not-allowed}#withdrawModal .grid{grid-template-columns:1fr 1fr;align-items:start}#withdrawModal .field:first-child{grid-column:1/-1}#withdrawModal #withdrawAmount{display:flex;align-items:center;justify-content:flex-start;min-height:42px;padding:10px 12px;background:#0c182a;border:1px solid var(--line);border-radius:8px;font-size:16px;letter-spacing:.02em}#withdrawModal input{min-height:42px}.@media(max-width:600px){.grid,.items{grid-template-columns:1fr}.wrap{padding:14px 10px}}
+
+/* Millie unified clean workspace */
+:root{color-scheme:light;--bg:#f5f7fb;--card:#fff;--line:#e2e8f0;--txt:#172438;--muted:#718096;--blue:#315fce;--green:#16845b;--amber:#98640c}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;line-height:1.5}
+.wrap{max-width:1120px;padding:30px 22px}
+.top{padding:4px 0 20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand{font-size:16px;letter-spacing:.025em;color:#172438}
+.muted,small{color:#7b8798}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin:14px 0;box-shadow:0 2px 8px #17243808}
+h2{font-size:17px;letter-spacing:-.02em;color:#1b2b43;margin:0 0 8px}
+.grid{gap:13px}
+input,select,textarea{background:#fff;color:#1e2d43;border:1px solid #d9e1eb;border-radius:9px;padding:11px 12px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#7da0ed;box-shadow:0 0 0 3px #315fce16}
+label{color:#718096;font-size:10px;letter-spacing:.04em}
+.btn{background:#315fce;color:#fff;border-radius:9px;padding:10px 15px;font-size:12px;font-weight:750;box-shadow:none}
+.btn:hover{filter:brightness(.96)}
+.btn.alt{background:#edf2f8;color:#40516a}
+.stats{gap:12px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:11px;padding:15px;box-shadow:0 2px 7px #17243808}
+.stat b{font-size:22px;letter-spacing:-.025em;color:#1c2b42}
+.stat small{font-size:10px}
+.stat.unpaid{border-color:#eadbb9;background:#fffaf0}.stat.unpaid b{color:#98640c}
+.stat.paid{border-color:#d4eadf;background:#f5fbf7}.stat.paid b{color:#16845b}
+.stat.volunteer{border-color:#e5d9f1;background:#faf7fe}.stat.volunteer b{color:#8150bd}
+.section{color:#65758c;font-size:10px;letter-spacing:.09em;margin:20px 0 9px}
+.item{background:#f8fafd;border:1px solid #e6ebf2;border-radius:9px;padding:11px}
+.item input{background:#fff;border-radius:8px}
+.rowrec{background:#fff;border:1px solid #e5eaf1;border-radius:10px;padding:13px;margin:9px 0}
+.pill{border-radius:6px;padding:4px 8px;background:#eef2f7;color:#607087;font-weight:750}
+.pill.approved,.pill.paid,.pill.modified_approved{background:#e7f6ee;color:#16744e}
+.pill.pending,.pill.awaiting_builder_confirmation{background:#fff5df;color:#94620b}
+.pill.rejected,.pill.changes_requested{background:#fff0f1;color:#b52d3c}
+.progress{height:9px;background:#e9eef5;border-radius:20px}
+.progress .hq-fill{background:#9aa8ba}
+.progress .builder-fill{background:#16845b}
+.progress-legend{color:#7b8798}
+.price-tag{color:#315fce;background:#edf3ff;border:1px solid #dce7fb;border-radius:6px;padding:3px 7px}
+.sample{background:#f8fafd;border:1px solid #e6ebf2;border-radius:10px}
+.sample-link{border:1px solid #dce5f2;border-radius:6px;background:#f0f4fa;color:#315fce}
+.notice{background:#fff8e8;border:1px solid #f0dfb7;color:#86601a;border-radius:9px}
+.portal-nav{gap:9px;margin:14px 0}
+.portal-nav .btn{min-width:120px}
+.portal-modal{background:#17243866;backdrop-filter:blur(3px)}
+.modal-box{background:#fff;color:#172438;border:1px solid #e2e8f0;border-radius:16px;box-shadow:0 18px 60px #17243825;padding:20px}
+.modal-head{background:#fff}
+details.record-detail{background:#f8fafd;border:1px solid #e5eaf1;border-radius:9px}
+details.record-detail summary{color:#315fce}
+.diff>div{background:#fff;border:1px solid #e5eaf1;border-radius:8px}
+.diff .before{color:#bd4650}.diff .after{color:#16845b}
+.record-line{border-bottom:1px solid #e7ecf2}
+@media(max-width:700px){.wrap{padding:16px 11px}.card{padding:15px}.stats{gap:8px}.stat{min-width:calc(50% - 8px);padding:12px}.stat b{font-size:19px}.portal-nav .btn{min-width:0}.modal-box{padding:14px}}
+
 </style></head><body><div class="wrap">
-<header class="top"><div><div class="brand">◆ BUILDER PORTAL</div><div class="muted">Submit work · Track approvals · View project progress</div></div><button id="logout" class="btn alt hidden">Sign out</button></header>
+<header class="top"><div><div class="brand">BUILDER PORTAL</div><div class="muted">Submit work · Track approvals · View project progress</div></div><button id="logout" class="btn alt hidden">Sign out</button></header>
 <section id="login" class="card"><h2>Builder sign in</h2><p class="muted">Use the Builder ID and passcode assigned by HQ.</p><div class="grid"><div class="field"><label>BUILDER ID</label><input id="code" placeholder="B-0001" autocomplete="username"></div><div class="field"><label>PASSCODE</label><input id="pass" type="password" inputmode="numeric" autocomplete="current-password"></div></div><div class="actions" style="margin-top:12px"><button class="btn" id="loginBtn">Sign in</button><span id="loginMsg" class="muted"></span></div></section>
 <main id="app" class="hidden">
 <div class="card"><div class="head"><div><h2 id="welcome">My dashboard</h2><div class="muted" id="teamName"></div></div><button class="btn alt" id="refresh">Refresh</button></div><div class="stats" style="margin-top:12px"><div class="stat"><small>My submitted records</small><b id="nRecords">0</b></div><div class="stat unpaid" id="earningsStat"><small id="earningsLabel">Unpaid balance</small><b id="unpaid">0 MMK</b></div><div class="stat paid"><small>Paid total</small><b id="paid">0 MMK</b></div><div class="stat"><small>Pending review</small><b id="pending">0</b></div></div></div>
